@@ -1,0 +1,8 @@
+High-level development rule
+
+• Build bottom-up using a design system as the single source of truth
+• All UI must be composed from reusable UI components and feature modules
+• Pages only assemble modules. They never define styles, tokens, or visual logic
+• No repeated styles, layouts, or patterns. If it repeats, abstract it
+• Modular code is mandatory. Each unit must be reusable, isolated, and predictable
+• Consistency is enforced by structure, not by convention
