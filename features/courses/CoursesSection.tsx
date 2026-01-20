@@ -4,11 +4,11 @@ import { coursesData } from './coursesData';
 
 export const CoursesSection = () => {
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="py-20 bg-surface-secondary">
       <Container>
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Courses</h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <h2 className="text-3xl font-bold text-foreground mb-4">Our Courses</h2>
+          <p className="text-lg text-text-secondary max-w-2xl mx-auto">
             Choose from our comprehensive range of courses designed to help you excel in your academic and professional journey.
           </p>
         </div>

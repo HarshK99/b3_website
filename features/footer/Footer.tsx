@@ -5,7 +5,7 @@ import { footerData } from './footerData';
 
 export const Footer = () => {
   return (
-    <footer className="bg-gray-900 text-white py-12">
+    <footer className="bg-surface-secondary text-foreground py-12">
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Logo and Description */}
@@ -13,7 +13,7 @@ export const Footer = () => {
             <Link href={footerData.logo.href} className="text-xl font-bold mb-4 block">
               {footerData.logo.text}
             </Link>
-            <p className="text-gray-400 text-sm">{footerData.description}</p>
+            <p className="text-text-secondary text-sm">{footerData.description}</p>
           </div>
 
           {/* Quick Links */}
@@ -22,7 +22,7 @@ export const Footer = () => {
             <ul className="space-y-2">
               {footerData.links.quickLinks.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-gray-400 hover:text-white transition-colors text-sm">
+                  <Link href={link.href} className="text-text-secondary hover:text-accent transition-colors text-sm">
                     {link.label}
                   </Link>
                 </li>
@@ -36,7 +36,7 @@ export const Footer = () => {
             <ul className="space-y-2">
               {footerData.links.support.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-gray-400 hover:text-white transition-colors text-sm">
+                  <Link href={link.href} className="text-text-secondary hover:text-accent transition-colors text-sm">
                     {link.label}
                   </Link>
                 </li>
@@ -47,7 +47,7 @@ export const Footer = () => {
           {/* Contact */}
           <div>
             <h3 className="font-semibold mb-4">Contact Us</h3>
-            <div className="text-gray-400 text-sm space-y-2">
+            <div className="text-text-secondary text-sm space-y-2">
               <p>{footerData.contact.address}</p>
               <p>{footerData.contact.phone}</p>
               <p>{footerData.contact.email}</p>
@@ -57,7 +57,7 @@ export const Footer = () => {
                 <a
                   key={social.platform}
                   href={social.href}
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-text-secondary hover:text-accent transition-colors"
                   aria-label={social.platform}
                 >
                   {social.icon}
@@ -67,8 +67,8 @@ export const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-gray-800 mt-8 pt-8 text-center">
-          <p className="text-gray-400 text-sm">{footerData.copyright}</p>
+        <div className="border-t border-border mt-8 pt-8 text-center">
+          <p className="text-text-secondary text-sm">{footerData.copyright}</p>
         </div>
       </Container>
     </footer>

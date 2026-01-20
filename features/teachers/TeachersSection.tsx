@@ -4,11 +4,11 @@ import { teachersData } from './teachersData';
 
 export const TeachersSection = () => {
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="py-20 bg-surface-secondary">
       <Container>
         <div className="text-center mb-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Expert Faculty</h2>
-          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+          <h2 className="text-3xl font-bold text-foreground mb-4">Our Expert Faculty</h2>
+          <p className="text-lg text-text-secondary max-w-2xl mx-auto">
             Learn from experienced professionals and qualified educators dedicated to your success.
           </p>
         </div>

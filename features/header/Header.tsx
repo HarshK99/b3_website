@@ -6,10 +6,10 @@ import { headerData } from './headerData';
 
 export const Header = () => {
   return (
-    <header className="bg-white shadow-sm border-b border-gray-200">
+    <header className="bg-surface shadow-sm border-b border-border">
       <Container>
         <Stack direction="horizontal" spacing="lg" className="justify-between items-center py-4">
-          <Link href={headerData.logo.href} className="text-xl font-bold text-gray-900">
+          <Link href={headerData.logo.href} className="text-xl font-bold text-foreground">
             {headerData.logo.text}
           </Link>
 
@@ -18,7 +18,7 @@ export const Header = () => {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-gray-700 hover:text-blue-600 transition-colors"
+                className="text-text-secondary hover:text-accent transition-colors"
               >
                 {item.label}
               </Link>
