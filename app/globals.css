@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0f0f0f;
+  --background: #1a1a1a;
   --foreground: #ffffff;
-  --surface: #1a1a1a;
-  --surface-secondary: #262626;
-  --text-secondary: #a1a1aa;
-  --text-tertiary: #71717a;
-  --border: #404040;
-  --border-secondary: #525252;
-  --accent: #14b8a6;
-  --accent-hover: #0d9488;
+  --surface: #333333;
+  --surface-secondary: #4a4a4a;
+  --text-secondary: #cccccc;
+  --text-tertiary: #999999;
+  --border: #666666;
+  --border-secondary: #808080;
+  --accent: #fcae18;
+  --accent-hover: #d97706;
   --font-sans: 'Inter', system-ui, sans-serif;
   --font-heading: 'Poppins', system-ui, sans-serif;
 }

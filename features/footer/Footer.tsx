@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { Container } from '@/components/ui/container';
 import { Stack } from '@/components/ui/stack';
 import { footerData } from './footerData';
@@ -10,8 +11,17 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Logo and Description */}
           <div>
-            <Link href={footerData.logo.href} className="text-xl font-bold mb-4 block">
-              {footerData.logo.text}
+            <Link href={footerData.logo.href} className="flex items-center space-x-2 mb-4">
+              {footerData.logo.image && (
+                <Image
+                  src={footerData.logo.image}
+                  alt={footerData.logo.text}
+                  width={40}
+                  height={40}
+                  className="h-10 w-auto"
+                />
+              )}
+              <span className="text-xl font-bold">{footerData.logo.text}</span>
             </Link>
             <p className="text-text-secondary text-sm">{footerData.description}</p>
           </div>

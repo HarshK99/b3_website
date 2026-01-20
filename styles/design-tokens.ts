@@ -1,51 +1,59 @@
 // Design Tokens - Single source of truth for design system
 
 export const colors = {
-  // Semantic colors for dark theme
-  background: '#0f0f0f', // Very dark background
-  surface: '#1a1a1a', // Slightly lighter surface
-  surfaceSecondary: '#262626', // Even lighter for cards/hover
-  text: '#ffffff', // Primary text
-  textSecondary: '#a1a1aa', // Secondary text
-  textTertiary: '#71717a', // Tertiary text
-  border: '#404040', // Subtle borders
-  borderSecondary: '#525252', // Lighter borders
+  // Semantic colors derived from logo colors
+  // Neutral base: #333333 (dark gray)
+  // Accent: #fcae18 (golden orange)
 
-  // Accent color - energetic teal
+  // Backgrounds - darkest neutrals
+  background: '#1a1a1a', // Derived darker from #333333
+  surface: '#333333', // Primary neutral base
+  surfaceSecondary: '#4a4a4a', // Lighter surface for cards/hover
+
+  // Text - high contrast on dark
+  text: '#ffffff', // Primary text
+  textSecondary: '#cccccc', // Secondary text (lighter gray)
+  textTertiary: '#999999', // Tertiary text
+
+  // Borders and dividers
+  border: '#666666', // Subtle borders
+  borderSecondary: '#808080', // Lighter borders
+
+  // Accent - brand color with variants
   accent: {
-    50: '#f0fdfa',
-    100: '#ccfbf1',
-    200: '#99f6e4',
-    300: '#5eead4',
-    400: '#2dd4bf',
-    500: '#14b8a6', // Dominant accent
-    600: '#0d9488',
-    700: '#0f766e',
-    800: '#115e59',
-    900: '#134e4a',
+    50: '#fef7ed', // Very light
+    100: '#fef3c7', // Light
+    200: '#fde68a', // Lighter
+    300: '#fcd34d', // Light
+    400: '#fbbf24', // Medium light
+    500: '#fcae18', // Brand accent
+    600: '#d97706', // Darker
+    700: '#b45309', // Even darker
+    800: '#92400e', // Dark
+    900: '#78350f', // Very dark
   },
 
-  // Neutral grays for backgrounds and subtle elements
+  // Neutral grays for additional needs
   neutral: {
     50: '#fafafa',
-    100: '#f4f4f5',
-    200: '#e4e4e7',
+    100: '#f5f5f5',
+    200: '#e5e5e5',
     300: '#d4d4d8',
-    400: '#a1a1aa',
-    500: '#71717a',
-    600: '#52525b',
-    700: '#3f3f46',
-    800: '#27272a',
-    900: '#18181b',
+    400: '#a3a3a3',
+    500: '#737373',
+    600: '#525252',
+    700: '#404040',
+    800: '#262626',
+    900: '#171717',
   },
 
-  // Legacy primary (blue) kept for compatibility, but prefer accent
+  // Legacy primary kept for compatibility
   primary: {
-    50: '#eff6ff',
-    100: '#dbeafe',
-    500: '#3b82f6',
-    600: '#2563eb',
-    900: '#1e3a8a',
+    50: '#fef7ed',
+    100: '#fef3c7',
+    500: '#fcae18',
+    600: '#d97706',
+    900: '#78350f',
   },
 };
 

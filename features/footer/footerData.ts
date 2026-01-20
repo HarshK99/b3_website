@@ -1,6 +1,7 @@
 export const footerData = {
   logo: {
     text: 'B3 Coaching Institute',
+    image: '/logo.jpg',
     href: '/',
   },
   description: 'Empowering CA aspirants and students from class 9 to 12 with expert coaching and personalized guidance.',
