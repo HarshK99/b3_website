@@ -1,6 +1,6 @@
 export const headerData = {
   logo: {
-    text: 'B3 Coaching Institute',
+    text: 'B3 Academy',
     image: '/logo.jpg',
     href: '/',
   },

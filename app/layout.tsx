@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "B3 Coaching Institute - CA & Academic Excellence",
+  title: "B3 Academy - Believe Build Become",
   description: "Premier coaching institute for CA aspirants and students from class 9 to 12. Expert faculty, proven results, comprehensive courses.",
   icons: {
     icon: '/logo.jpg',
